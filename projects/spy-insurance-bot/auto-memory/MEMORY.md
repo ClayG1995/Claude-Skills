@@ -12,7 +12,7 @@
 - [feedback_paul_apply_explorer_first.md](feedback_paul_apply_explorer_first.md) — On /paul:apply with multi-task/multi-file plans, dispatch Explore agent for consolidated context report before direct file reads
 
 ## Project
-- [project_gsd_initialized.md](project_gsd_initialized.md) — GSD project initialized with 66 requirements across 5 phases, correctness-first
+- PAUL is sole workflow framework (GSD retired 2026-04-12). Historical: `project_gsd_initialized.md` — 66 requirements, 5 phases, correctness-first (archived).
 - [project_single_command_startup.md](project_single_command_startup.md) — Must start via 1 command, will integrate into tt-btc-bot on DigitalOcean VPS
 - [project_phase32_status.md](project_phase32_status.md) — Phase 32 executed with 30+ hotfixes, DualCache integration still pending
 - [project_ctm_spec_v5.md](project_ctm_spec_v5.md) — CTM basket spec was v5 for Phase 3 (now superseded by v7)

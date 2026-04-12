@@ -164,7 +164,7 @@ Use string votes: `"bull"`, `"bear"`, `"neutral"` from `src/core/constants.py`.
 
 ## Documentation Rules
 
-6 docs max: README, CHANGELOG, CLAUDE, AGENTS, ARCHITECTURE, DEPLOYMENT. `.planning/` exempt.
+6 docs max: README, CHANGELOG, CLAUDE, AGENTS, ARCHITECTURE, DEPLOYMENT. `.paul/` exempt. Legacy `.planning/` is historical archive (GSD retired); no new files there.
 
 ## Environment Variables
 

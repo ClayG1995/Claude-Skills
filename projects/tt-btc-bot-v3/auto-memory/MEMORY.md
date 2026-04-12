@@ -71,8 +71,8 @@
 - ALWAYS commit after every set of changes -- never ask first
 - ALWAYS commit ground truth CSVs and `Reverse-engineering-files/`
 - PowerShell can't handle multi-line Python `-c` commands -- use temp scripts
-- `.planning/` directory exempt from 6-docs-only rule
-- GSD workflow: see `gsd-execution-workflow.md`; profile in `.planning/config.json`
+- `.paul/` directory exempt from 6-docs-only rule
+- PAUL is sole workflow framework (GSD retired 2026-04-12). `.planning/` is historical archive; no new work there. See `.paul/SPECIAL-FLOWS.md` for mandatory skills.
 - **MANDATORY**: When user says orchestrate/team/agents/teammates/swarm -> read `~/.claude/skills/learned/team-orchestration-patterns.md` FIRST
 
 ## Plan Execution Workflow (per plan)
@@ -80,7 +80,7 @@
 2. **Architect** -- receives explorer data, does analysis/design review.
 3. **TDD** -- writes tests first, implements to pass, commits.
 4. **Explorer** (post-impl) -- reads changed files, reports raw facts before audit
-5. **5-Agent Audit** (parallel) -- code-reviewer, architect, quant, security-reviewer, gsd-verifier
+5. **5-Agent Audit** (parallel) -- code-reviewer, architect, quant, security-reviewer, paul:audit
 6. **TDD Fix** -- fix audit issues until 0 CRITICAL/HIGH/MEDIUM
 
 ## Orchestrator Rule (NON-NEGOTIABLE)
@@ -186,3 +186,9 @@
 
 ## RE V3 Round Findings (2026-03-21)
 - [V3 investigation results](re_v3_round_findings.md) -- source hierarchy: Spec > Discord > CSVs > Pine scripts (RE attempts, NOT GT)
+
+## KTF Feature Analysis (2026-04-12)
+- [Full AUC/MI/CV per feature](re_ktf_feature_analysis_findings.md) — BB%B, Hamming, Keltner have weak signal; ma_vote_short has top AUC=0.75 for Long; MA+CCI dominates
+- Adaptive-N ensemble (N=4 Long, N=5 Short, thr=0.45 Short) broke through to 0.8285 (from 0.8251)
+- Ruled out: HMA, KAMA, ADX/DMI, Donchian, ROC, CMO, MACD, CCI-HLC, squeeze, BB-Keltner squeeze, stacked meta-DT
+- Session ceiling: 0.8285 combined (L=0.8023, S=0.8994)

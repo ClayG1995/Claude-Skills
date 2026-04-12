@@ -14,7 +14,7 @@ Global skills apply to any project. These skills are cross-project — they only
 | `cross-project-convention-reconciliation/` | About to copy/port code from one project to the other. About to merge conflicting `settings.py`/`config.yaml`/env-var namespaces. |
 | `tenant-routing-unification/` | Adding a route, merging FastAPI router trees, changing the tenant path prefix, reconciling auth middleware ordering. |
 | `shared-tastytrade-session/` | Any code that calls `Session(client_secret, refresh_token)` or `get_event()` — both projects instantiate their own session today. |
-| `paul-gsd-workflow-unification/` | Starting a new phase, plan, or milestone while both PAUL and GSD workflows are active. |
+| `paul-workflow-standard/` | Starting a new phase, plan, or milestone. PAUL is the sole framework; GSD retired. |
 
 ## How to use these during the merge
 

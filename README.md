@@ -41,7 +41,7 @@ Single source of truth for every Claude Code skill / rule / memory / learned pat
 
 - **Starting a new feature?** Read `merge-support/README.md` first (cross-project invariants), then any applicable `global/skills/<name>/SKILL.md`.
 - **Debugging a trading bug?** Check `projects/<repo>/auto-memory/MEMORY.md` for project-specific gotchas, then `global/skills/learned/` for process/patterns.
-- **Planning / GSD / PAUL work?** `paul-framework/workflows/` has the canonical phase workflows. `global/commands/gsd/` and `global/commands/paul/` are the slash-commands.
+- **Planning / PAUL work?** `paul-framework/workflows/` has the canonical phase workflows. `global/commands/paul/` are the slash-commands. GSD has been retired — any remaining `.planning/` directories in project repos are historical archive.
 - **Onboarding a new agent?** `global/agents/` is the canonical agent library; `global/rules/agents.md` is the orchestration policy.
 
 ## Merge-support skills (new — see `merge-support/`)
@@ -52,7 +52,7 @@ These were authored specifically to smooth the future tt-btc + SPY merge. Each e
 - `cross-project-convention-reconciliation/` — how to resolve conflicting conventions (auth flow, env vars, route prefixes)
 - `tenant-routing-unification/` — merging two `/api/v1/{tenant}/...` router trees
 - `shared-tastytrade-session/` — one TT SDK session per user, shared across strategies
-- `paul-gsd-workflow-unification/` — when both frameworks are active, precedence + non-duplication rules
+- `paul-workflow-standard/` — PAUL is the sole workflow framework; GSD retired; migration + invariants documented
 
 ## Invariant map — where to find non-negotiable rules
 
