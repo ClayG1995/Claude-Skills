@@ -1,0 +1,25 @@
+{
+  "name": "spy-trading-platform",
+  "version": "2.0.0",
+  "milestone": {
+    "name": "AEGIS Remediation",
+    "version": "3.1.0",
+    "status": "in_progress"
+  },
+  "phase": {
+    "number": 12,
+    "name": "CI/Coverage Enforcement",
+    "status": "not_started"
+  },
+  "loop": {
+    "plan": null,
+    "position": "IDLE"
+  },
+  "timestamps": {
+    "created_at": "2026-04-09T00:00:00Z",
+    "updated_at": "2026-04-12T21:15:00Z"
+  },
+  "satellite": {
+    "groom": true
+  }
+}
